@@ -1,0 +1,13 @@
+# Optional packages for the video step (Persian transcription + fun face match).
+# Also needs ffmpeg on PATH. Unpinned: pin to the versions that work on your machine
+# (run `pip freeze` and copy those lines) before sharing the project.
+python-multipart
+numpy
+opencv-python-headless
+vosk
+deepface
+tf-keras
+# Alternative speech-to-text engine (large model download):
+# faster-whisper
+# For the video tests only:
+# scikit-image
